@@ -56,7 +56,7 @@ A Spotify-inspired UI clone built using HTML and CSS.
 
 ##  Certifications
 
-- Internship in Machine Learning – Livewire  
+- IT Intern - RVSi Global 
 - Internship in Cyber Security – Corizo  
 - NPTEL Certification – Ethical Hacking and Cyber Security 
 
